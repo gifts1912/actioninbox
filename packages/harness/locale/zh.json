@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "智能体审批收件箱 · ActionInbox",
+    "description": "智能体审批收件箱：汇总待审批事项与失败事件，合并重复事件并延后提醒。不代替用户审批或执行命令，本机处理。",
+    "detail": "README.zh.md"
+  }
+}
