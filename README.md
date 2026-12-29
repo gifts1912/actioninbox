@@ -111,4 +111,14 @@ Use `npx -y actioninbox-mcp@0.1.2 mcp` for stdio. To register with one of Cursor
 
 ![ActionInbox 中文示例](assets/demo-actioninbox-zh.gif)
 
+## DeepSeek Harness
+
+[怎样集中查看待审批事项和失败任务？](https://www.zhiyuanv.com/deepseek-harness-actioninbox-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=actioninbox) · [智能体运维](https://www.zhiyuanv.com/deepseek-harness-agents-workflows.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=actioninbox)
+
+点击「体验示例」，先查看等我处理和未读结果。 示例中 1 项等待处理、0 项失败、3 条结果未读。点开来源，核实属于哪段会话。
+
+[How do I review pending approvals and failed tasks together?](https://www.zhiyuanv.com/en/deepseek-harness-actioninbox-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=actioninbox) · [Agent operations](https://www.zhiyuanv.com/en/deepseek-harness-agents-workflows.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=actioninbox)
+
+Run the example. Compare pending items and unread results. One item is waiting, none failed and three results are unread. Check the source before acting.
+
 [More local tools by Zhiyuan Vision](https://www.zhiyuanv.com/software.html?utm_source=github_crosspromo)
