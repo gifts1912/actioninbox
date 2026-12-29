@@ -4,6 +4,16 @@ Agent Approval Inbox — Organize pending approvals and failed events. Group rep
 
 [中文使用指南](packages/harness/README.zh.md) · [English guide](packages/harness/README.md) · [Zhiyuan Vision tools](https://www.zhiyuanv.com/software.html?lang=en)
 
+## Try it in DeepSeek Harness
+
+Import local records or inspect supported session events. Distinguish simultaneous requests by reference and return to the original session.
+
+[See the walkthrough](https://www.zhiyuanv.com/en/deepseek-harness-actioninbox-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=actioninbox)
+
+导入本地记录或查看受支持的会话事件。用事项引用区分同一秒的请求，再回原会话处理。
+
+[操作教程](https://www.zhiyuanv.com/deepseek-harness-actioninbox-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=actioninbox)
+
 ## Install
 
 ```bash
