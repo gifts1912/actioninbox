@@ -1,0 +1,42 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "actioninbox",
+  "displayName": "Agent Approval Inbox · ActionInbox",
+  "version": "0.1.1",
+  "description": "Agent Approval Inbox — Organize pending approvals and failed events. Group repeated events and snooze reminders. Local processing on your computer.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Use ActionInbox in the current workspace",
+    "Run ActionInbox on this project and open the interactive view"
+  ],
+  "author": {
+    "name": "Yunfan"
+  },
+  "homepage": "https://zhiyuanv.com/actioninbox.html",
+  "license": "UNLICENSED",
+  "keywords": [
+    "actioninbox",
+    "智能体审批收件箱",
+    "审批收件",
+    "agent approval inbox",
+    "approval",
+    "inbox",
+    "agent",
+    "notification",
+    "event",
+    "reminder",
+    "digest",
+    "workflow",
+    "review",
+    "pending",
+    "deepseek-harness",
+    "dsh-plugin",
+    "mcp-server",
+    "mcp",
+    "local-first",
+    "typescript",
+    "codex",
+    "claude-code",
+    "cursor"
+  ]
+}

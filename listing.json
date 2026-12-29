@@ -1,0 +1,80 @@
+{
+  "name": "actioninbox",
+  "displayName": "Agent Approval Inbox · ActionInbox",
+  "displayNameShort": "Approval Inbox · ActionInbox",
+  "displayNameZh": "智能体审批收件箱 · ActionInbox",
+  "displayNameMiniZh": "审批收件",
+  "description": "Agent Approval Inbox — Organize pending approvals and failed events. Group repeated events and snooze reminders. Local processing on your computer.",
+  "descriptionZh": "智能体审批收件箱：汇总待审批事项与失败事件，合并重复事件并延后提醒。不代替用户审批或执行命令，本机处理。",
+  "capabilities": [
+    "Organize pending approvals and failed events",
+    "Group repeated events and snooze reminders",
+    "Process files locally without uploading source data"
+  ],
+  "capabilitiesZh": [
+    "汇总待审批事项与失败事件",
+    "合并重复事件并延后提醒",
+    "不代替用户审批或执行命令，在本机处理"
+  ],
+  "keywords": [
+    "actioninbox",
+    "智能体审批收件箱",
+    "审批收件",
+    "Agent Approval Inbox",
+    "approval",
+    "inbox",
+    "agent",
+    "notification",
+    "event",
+    "reminder",
+    "digest",
+    "workflow",
+    "review",
+    "pending",
+    "deepseek-harness",
+    "dsh-plugin",
+    "mcp-server",
+    "mcp",
+    "local-first",
+    "typescript",
+    "codex",
+    "claude-code",
+    "cursor"
+  ],
+  "coreTerms": [
+    "审批收件",
+    "Agent Approval Inbox",
+    "Approval Inbox",
+    "approval"
+  ],
+  "githubTopics": [
+    "approval",
+    "inbox",
+    "agent",
+    "notification",
+    "event",
+    "reminder",
+    "digest",
+    "workflow",
+    "review",
+    "pending",
+    "deepseek-harness",
+    "dsh-plugin",
+    "mcp-server",
+    "mcp",
+    "local-first",
+    "typescript",
+    "codex",
+    "claude-code",
+    "cursor",
+    "actioninbox"
+  ],
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/actioninbox.html",
+  "repository": "https://github.com/gifts1912/actioninbox",
+  "category": "development"
+}

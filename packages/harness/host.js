@@ -23869,7 +23869,7 @@ import { join as join5 } from "node:path";
 // package.json
 var package_default = {
   name: "actioninbox",
-  version: "0.1.0",
+  version: "0.1.1",
   private: true,
   type: "module",
   description: "\u667A\u80FD\u4F53\u5BA1\u6279\u6536\u4EF6\u7BB1\uFF1A\u6C47\u603B\u5F85\u5BA1\u6279\u4E8B\u9879\u4E0E\u5931\u8D25\u4E8B\u4EF6\uFF0C\u5408\u5E76\u91CD\u590D\u4E8B\u4EF6\u5E76\u5EF6\u540E\u63D0\u9192\u3002\u4E0D\u4EE3\u66FF\u7528\u6237\u5BA1\u6279\u6216\u6267\u884C\u547D\u4EE4\uFF0C\u672C\u673A\u5904\u7406\u3002",
