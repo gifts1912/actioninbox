@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/actioninbox",
   "title": "Agent Approval Inbox · ActionInbox",
   "description": "Agent Approval Inbox — Organize pending approvals and failed events",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "websiteUrl": "https://zhiyuanv.com/actioninbox.html",
   "repository": {
     "url": "https://github.com/gifts1912/actioninbox",
@@ -22,7 +22,7 @@
     {
       "registryType": "npm",
       "identifier": "actioninbox-mcp",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "transport": {
         "type": "stdio"
       },
