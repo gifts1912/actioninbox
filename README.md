@@ -202,3 +202,10 @@ Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the
 
 </details>
 <!-- related-plugins:end -->
+
+
+## Pro annual pass · Pro 年会员
+
+免费预览。所有待审批事项、风险与来源均可查看。显示失败总数和最近 3 组失败详情。Pro 可展开其余失败分组的历史来源或查看完整的未提醒摘要。 **¥29.9/年**，仅本插件有效，到期不自动续费。在插件面板开通或恢复，受限宿主只提供恢复入口。
+
+All pending approvals and three failure groups free. Pro includes failure history and digest. **CNY 29.9/year** for ActionInbox only. No automatic renewal. Open the plugin panel to purchase or restore access. Some hosts support restoration only.
