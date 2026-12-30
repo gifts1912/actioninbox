@@ -1,6 +1,6 @@
 {
   "name": "dsh-actioninbox",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Agent Approval Inbox — Organize pending approvals and failed events. Group repeated events and snooze reminders. Local processing on your computer.",
   "homepage": "https://zhiyuanv.com/actioninbox.html",
   "repository": {
